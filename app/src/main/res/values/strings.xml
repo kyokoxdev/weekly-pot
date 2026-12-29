@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Weekly Pot</string>
+    <string name="total_saved">Total saved</string>
+    <string name="weekly_pot">Weekly pot</string>
+    <string name="side_pot">Side pot</string>
+    <string name="settings">Change the plan</string>
+    <string name="stairs">%1$d of %2$d weeks are in</string>
+
+    <string name="where_running">Week %1$d of %2$d, %3$s to %4$s</string>
+    <string name="where_before">Week 1 starts on %1$s</string>
+    <string name="where_after">All %1$d weeks have passed</string>
+
+    <string name="add_week">Add %1$s for week %2$d</string>
+    <string name="add_extra">Add extra money</string>
+    <string name="up_to_date_next">You’re up to date. Week %1$d starts on %2$s and asks for %3$s.</string>
+    <string name="up_to_date">You’re up to date.</string>
+    <string name="plan_complete">Every week is in. Well done.</string>
+    <plurals name="missed">
+        <item quantity="one">%1$d missed week, %2$s to catch up</item>
+        <item quantity="other">%1$d missed weeks, %2$s to catch up</item>
+    </plurals>
+
+    <string name="weeks_tab">Weeks</string>
+    <string name="week_name">Week %1$d</string>
+    <string name="range">%1$s to %2$s</string>
+    <string name="range_now">This week, until %1$s</string>
+    <string name="range_missed">Missed, %1$s to %2$s</string>
+    <string name="state_in">Added</string>
+    <string name="state_out">Not added</string>
+
+    <string name="ask_add_week">Add week %1$d?</string>
+    <string name="ask_add_week_text">%1$s goes into the weekly pot.</string>
+    <string name="ask_remove_week">Take week %1$d out?</string>
+    <string name="ask_remove_week_text">%1$s comes off the weekly pot. You can add the week again later.</string>
+    <string name="add">Add</string>
+    <string name="take_out">Take out</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+
+    <string name="extra_empty">No extra money yet. Add some whenever you like.</string>
+    <string name="extra_plain">Extra money</string>
+    <string name="extra_new">Add to the side pot</string>
+    <string name="extra_edit">Edit this entry</string>
+    <string name="amount">Amount in ₫</string>
+    <string name="note">Note (optional)</string>
+    <string name="amount_wrong">Enter an amount from 1 to %1$s</string>
+
+    <string name="plan_title">Change the plan</string>
+    <string name="plan_step">Week 1 amount in ₫, and how much each week grows by</string>
+    <string name="plan_weeks">Number of weeks</string>
+    <string name="plan_start">Week 1 starts on</string>
+    <string name="plan_total">Week 1 is %1$s, week 2 is %2$s. The whole plan adds up to %3$s.</string>
+    <string name="plan_note">Weeks you’ve already added keep the amount they were added with.</string>
+    <string name="weeks_wrong">Enter a number from %1$d to %2$d</string>
+</resources>

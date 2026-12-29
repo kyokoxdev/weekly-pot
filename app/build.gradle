@@ -1,0 +1,41 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'app.weeklypot'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'app.weeklypot'
+        minSdk 26
+        targetSdk 36
+        versionCode 1
+        versionName '1.0'
+    }
+
+    // The same key as the ready-made APK, so that a build from here installs over it and keeps the records.
+    signingConfigs {
+        own {
+            storeFile rootProject.file('signing/weeklypot.p12')
+            storePassword rootProject.file('signing/password.txt').text.trim()
+            keyAlias 'weeklypot'
+            keyPassword rootProject.file('signing/password.txt').text.trim()
+        }
+    }
+    buildTypes {
+        debug { signingConfig signingConfigs.own }
+        release { signingConfig signingConfigs.own }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    testOptions.unitTests.includeAndroidResources = true
+}
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.18.1'
+}

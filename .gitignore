@@ -1,0 +1,6 @@
+build/
+.gradle/
+.idea/
+local.properties
+# The signing key stays private: never publish it.
+signing/
