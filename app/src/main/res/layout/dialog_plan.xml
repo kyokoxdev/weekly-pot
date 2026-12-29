@@ -16,6 +16,27 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:text="@string/currency"
+            android:textColor="@color/ink_soft"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/plan_currency"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:gravity="start|center_vertical"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"
+            android:textAllCaps="false"
+            android:textColor="@color/weekly"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/plan_step_label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
             android:layout_marginTop="0dp"
             android:labelFor="@+id/plan_step"
             android:text="@string/plan_step"
@@ -27,8 +48,8 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:minHeight="48dp"
-            android:inputType="number"
-            android:digits="0123456789,"
+            android:inputType="numberDecimal"
+            android:digits="0123456789.,"
             android:imeOptions="actionDone"
             android:maxLines="1"
             android:textColor="@color/ink"

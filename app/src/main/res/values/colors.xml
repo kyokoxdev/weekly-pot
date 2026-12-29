@@ -13,4 +13,11 @@
     <color name="missed">#E3A33B</color>
     <color name="missed_text">#8A5A00</color>
     <color name="press">#22566078</color>
+    <!-- Chart marks, checked for contrast and for colour blindness. -->
+    <color name="chart_in">#1F57B8</color>
+    <color name="chart_missed">#C0800F</color>
+    <color name="chart_plan">#A9B4CB</color>
+    <color name="coin">#E3A33B</color>
+    <!-- On the dark notice bar, so light here and dark at night. -->
+    <color name="notice_action">#A9C6FF</color>
 </resources>

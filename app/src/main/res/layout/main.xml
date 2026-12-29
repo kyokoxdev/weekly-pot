@@ -4,7 +4,6 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/ground">
-
     <ListView
         android:id="@+id/list"
         android:layout_width="match_parent"
@@ -13,4 +12,50 @@
         android:divider="@null"
         android:dividerHeight="0dp"
         android:headerDividersEnabled="false" />
+
+    <FrameLayout
+        android:id="@+id/notice_room"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:id="@+id/notice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="12dp"
+            android:background="@drawable/notice"
+            android:elevation="6dp"
+            android:gravity="center_vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="4dp"
+            android:visibility="gone">
+            <TextView
+                android:id="@+id/notice_text"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textColor="@color/ground"
+                android:textSize="15sp" />
+
+            <Button
+                android:id="@+id/notice_action"
+                style="?android:attr/borderlessButtonStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minHeight="52dp"
+                android:text="@string/proof_add"
+                android:textAllCaps="false"
+                android:textColor="@color/notice_action"
+                android:textSize="15sp" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <app.weeklypot.CelebrationView
+        android:id="@+id/celebration"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:elevation="8dp"
+        android:visibility="gone" />
 </FrameLayout>

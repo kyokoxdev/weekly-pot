@@ -14,6 +14,7 @@
         android:paddingBottom="8dp">
 
         <TextView
+            android:id="@+id/extra_amount_label"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="0dp"
@@ -27,8 +28,8 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:minHeight="48dp"
-            android:inputType="number"
-            android:digits="0123456789,"
+            android:inputType="numberDecimal"
+            android:digits="0123456789.,"
             android:imeOptions="actionDone"
             android:maxLines="1"
             android:textColor="@color/ink"
@@ -54,5 +55,9 @@
             android:maxLines="1"
             android:textColor="@color/ink"
             android:textSize="16sp" />
+
+        <include
+            android:id="@+id/proof"
+            layout="@layout/proof" />
     </LinearLayout>
 </ScrollView>

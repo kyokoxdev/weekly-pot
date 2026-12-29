@@ -12,4 +12,9 @@
     <color name="missed">#D9A047</color>
     <color name="missed_text">#F0C06F</color>
     <color name="press">#33A3AEC6</color>
+    <color name="chart_in">#5B8DEF</color>
+    <color name="chart_missed">#BC8430</color>
+    <color name="chart_plan">#4C5873</color>
+    <color name="coin">#D9A047</color>
+    <color name="notice_action">#1F57B8</color>
 </resources>

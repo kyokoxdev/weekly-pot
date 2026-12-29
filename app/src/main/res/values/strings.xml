@@ -43,15 +43,85 @@
     <string name="extra_plain">Extra money</string>
     <string name="extra_new">Add to the side pot</string>
     <string name="extra_edit">Edit this entry</string>
-    <string name="amount">Amount in ₫</string>
+    <string name="amount">Amount in %1$s</string>
     <string name="note">Note (optional)</string>
-    <string name="amount_wrong">Enter an amount from 1 to %1$s</string>
+    <string name="amount_wrong">Enter an amount from %1$s to %2$s</string>
 
     <string name="plan_title">Change the plan</string>
-    <string name="plan_step">Week 1 amount in ₫, and how much each week grows by</string>
+    <string name="plan_step">Week 1 amount in %1$s, and how much each week grows by</string>
     <string name="plan_weeks">Number of weeks</string>
     <string name="plan_start">Week 1 starts on</string>
     <string name="plan_total">Week 1 is %1$s, week 2 is %2$s. The whole plan adds up to %3$s.</string>
     <string name="plan_note">Weeks you’ve already added keep the amount they were added with.</string>
     <string name="weeks_wrong">Enter a number from %1$d to %2$d</string>
+
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+    <string name="recorded">Added on %1$s</string>
+    <string name="recorded_first">Added on %1$s as %2$s</string>
+    <string name="ask_delete">Delete this entry?</string>
+    <string name="ask_delete_text">%1$s comes off the side pot.</string>
+    <string name="ask_picture_too">Its transfer picture is deleted too.</string>
+
+    <string name="added_week">Week %1$d added</string>
+    <string name="added_extra">Added to the side pot</string>
+    <string name="plus">+%1$s</string>
+
+    <string name="proof">Transfer picture</string>
+    <string name="proof_add">Add picture</string>
+    <string name="proof_camera">Take a photo</string>
+    <string name="proof_choose">Choose a picture</string>
+    <string name="proof_remove">Remove picture</string>
+    <string name="proof_open">Open the transfer picture</string>
+    <string name="proof_has">Has a transfer picture</string>
+    <string name="proof_saved">Picture saved</string>
+    <string name="proof_failed">That picture couldn’t be saved</string>
+    <string name="proof_no_app">No app on this phone can do that</string>
+
+    <string name="currency">Currency</string>
+    <string name="currency_find">Search by name or code</string>
+    <string name="convert_title">Convert to %1$s?</string>
+    <string name="convert_text">Everything you’ve recorded is converted at this rate. Each entry also keeps the amount it was first added with.</string>
+    <string name="convert_sum">%1$s becomes %2$s</string>
+    <string name="convert">Convert</string>
+    <string name="rate_label">1 %1$s in %2$s</string>
+    <string name="rate_wrong">Enter a rate above 0</string>
+    <string name="rate_too_much">That rate makes the amounts too large</string>
+    <string name="rate_none_yet">There’s no saved rate for this pair yet. You can type one.</string>
+    <string name="rate_looking">Looking for today’s rate. You can also type one.</string>
+
+    <string name="rates">Exchange rates</string>
+    <string name="rates_amount">Amount</string>
+    <string name="rates_from">From</string>
+    <string name="rates_to">To</string>
+    <string name="rates_swap">Swap the two currencies</string>
+    <string name="rates_line">1 %1$s = %2$s %3$s</string>
+    <string name="rates_day">Rate of %1$s</string>
+    <string name="rates_own_day">Your own rate, set on %1$s</string>
+    <string name="rates_none">No rate for this pair yet. Update the rates or type your own.</string>
+    <string name="rates_own">Type my own rate</string>
+    <string name="rates_online">Use the online rate</string>
+    <string name="rates_update">Update rates</string>
+    <string name="rates_updating">Updating the rates…</string>
+    <string name="rates_updated">The rates are up to date</string>
+    <string name="rates_failed">Couldn’t get new rates. The ones saved on this phone still work.</string>
+    <string name="rates_add">Add %1$s to the side pot</string>
+    <string name="rates_note">%1$s (%2$s)</string>
+    <string name="rates_source">Exchange rates: Frankfurter (frankfurter.dev). These are reference rates, so your bank’s will differ a little. The app downloads the same list for everyone and sends nothing about your savings.</string>
+
+    <string name="chart">Savings chart</string>
+    <string name="chart_week">Each week</string>
+    <string name="chart_total">Running total</string>
+    <string name="chart_when">Week %1$d, %2$s to %3$s</string>
+    <string name="chart_in">Added</string>
+    <string name="chart_missed">Missed</string>
+    <string name="chart_coming">To come</string>
+    <string name="chart_planned">Planned</string>
+    <string name="chart_saved">Weekly pot so far</string>
+    <string name="chart_by_then">The plan reaches %1$s by the end of this week.</string>
+    <string name="chart_saved_by">You’ve saved %1$s of the %2$s planned by this week.</string>
+    <string name="chart_end">The whole plan reaches %1$s on %2$s.</string>
+    <string name="chart_before">Week before</string>
+    <string name="chart_after">Week after</string>
+    <string name="chart_axis">Week</string>
 </resources>

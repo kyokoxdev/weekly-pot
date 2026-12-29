@@ -36,6 +36,14 @@
             android:textSize="13sp" />
     </LinearLayout>
 
+    <ImageView
+        android:id="@+id/has_proof"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginStart="8dp"
+        android:contentDescription="@string/proof_has"
+        android:src="@drawable/ic_proof" />
+
     <TextView
         android:id="@+id/amount"
         android:layout_width="wrap_content"
